@@ -10,6 +10,10 @@ The Interactive RoadMap LifeHub App uses a modular database design to store core
 
 The relational database in MySQL handles core system data, such as users, roles, modules, and plugins. Each table is designed with scalability and modularity in mind, allowing for expansion as new features or modules are added.
 
+== Sample ER:
+![ER](https://github.com/user-attachments/assets/0ea7d3dd-268d-40af-a048-304fbaa300d7)
+
+
 === Core Tables
 
 ==== users
