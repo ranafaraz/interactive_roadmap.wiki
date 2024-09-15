@@ -107,6 +107,7 @@ This collection logs all Create, Read, Update, and Delete operations performed o
   "user_id": "1",
   "timestamp": "2024-09-15T12:30:00Z"
 }
+```
 
 == Entity Relationship Diagram (ERD)
 
